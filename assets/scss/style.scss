@@ -968,9 +968,9 @@ html {
 		width: var(--icon-S);
 		height: var(--icon-S);
 		margin-left: auto;
-		transition:
-			background-color #{$dur}s ease-in-out,
-			border-color #{$dur}s ease-in-out;
+		// transition:
+		// 	background-color #{$dur}s ease-in-out,
+		// 	border-color #{$dur}s ease-in-out;
 	}
 
 	&:hover,
@@ -979,17 +979,20 @@ html {
 	&:focus-within {
 		outline: none;
 
-		.icon {
-			outline: none;
-			border-color: var(--color-highlight);
-			background-color: var(--color-highlight);
-		}
+		--color-highlight: var(--kami-silky-blue);
+
+		// .icon {
+		// 	outline: none;
+		// 	border-color: var(--color-highlight);
+		// 	background-color: var(--color-highlight);
+		// }
 	}
 
 	&__media {
 		display: block;
 		overflow: hidden;
-		border-radius: 0 0 calc(#{$fz-H4} * 0.4) calc(#{$fz-H4} * 0.4);
+		// border-radius: 0 0 calc(#{$fz-H4} * 0.4) calc(#{$fz-H4} * 0.4);
+		border-radius: 0;
 		aspect-ratio: 2 / 1;
 		background: var(--kami-silky-blue);
 	}
